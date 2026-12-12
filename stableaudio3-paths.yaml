@@ -1,0 +1,4 @@
+stableaudio3:
+    base_path: C:/AI/models/stableaudio3
+    checkpoints: checkpoints
+    text_encoders: text_encoders

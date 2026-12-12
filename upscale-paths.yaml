@@ -1,0 +1,3 @@
+cinema_upscale:
+    base_path: C:/AI/models/upscale
+    upscale_models: .

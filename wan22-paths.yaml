@@ -1,0 +1,9 @@
+wan22:
+    base_path: C:/AI/models/wan22
+    diffusion_models: diffusion_models
+    text_encoders: text_encoders
+    vae: vae
+
+studio_custom_nodes:
+    base_path: C:/AI/tools/ComfyUI_ipadapter_research/ComfyUI
+    custom_nodes: custom_nodes

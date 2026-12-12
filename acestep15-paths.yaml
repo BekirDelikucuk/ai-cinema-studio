@@ -1,0 +1,5 @@
+acestep15:
+    base_path: C:/AI/models/acestep15
+    diffusion_models: diffusion_models
+    text_encoders: text_encoders
+    vae: vae

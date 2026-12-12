@@ -1,0 +1,8 @@
+sd:
+  base_path: C:/AI/models/stable-diffusion
+  checkpoints: checkpoints
+  vae: vae
+motion:
+  base_path: C:/AI/projects/ai-film-studio/output/phase-q/t003-animatediff/experiment-base
+  custom_nodes: custom_nodes
+  animatediff_models: models/animatediff_models
